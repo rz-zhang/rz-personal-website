@@ -142,6 +142,14 @@ const PREPRINTS = [
     url: "https://arxiv.org/pdf/2609.28876",
   },
   {
+    title: "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    authors: "RSI-Exam Team",
+    venue: "Preprint on ArXiv",
+    year: "2026",
+    first: true,
+    url: "https://arxiv.org/pdf/2612.12838",
+  },
+  {
     title: "Precise Attribute Intensity Control in Large Language Models via Targeted Representation Editing",
     authors: "Rongzhi Zhang*, Liqin Ye*, Yuzhao Heng, Xiang Chen, Tong Yu, Lingkai Kong, Sudheer Chava and Chao Zhang.",
     venue: "Preprint on ArXiv",
