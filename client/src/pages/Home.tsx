@@ -533,7 +533,7 @@ export default function Home() {
                   <p className="text-base lg:text-lg leading-relaxed text-foreground/85 max-w-3xl mb-4">
                     I post-train LLMs at{" "}
                     <a href="https://www.amazon.com" target="_blank" rel="noopener noreferrer" className="font-medium text-terracotta hover:underline">Amazon Rufus Team</a>,
-                    working across data, harness, and training recipes. My current work focuses on RL for general capabilities and agentic search.
+                    working across data, harness, and training recipes. I use RL to make models better at open-ended tasks and long-horizon tasks, from instruction following to multi-step agent work. Such tasks rarely come with a reliable score, so I put as much effort into environments and evaluations as into the training itself.
                   </p>
                 </FadeIn>
                 <FadeIn>
