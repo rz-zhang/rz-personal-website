@@ -126,22 +126,6 @@ const PREPRINTS = [
     url: "https://arxiv.org/pdf/2609.29421",
   },
   {
-    title: "AlphaBet: Reinforcement Learning for LLM Event Forecasting Agents",
-    authors: "Liqin Ye, Rongzhi Zhang, Xin Liu, Zheng Li, Yuan He, Qingyu Yin, Priyanka Nigam and Chao Zhang.",
-    venue: "Preprint on ArXiv",
-    year: "2026",
-    first: true,
-    url: "https://arxiv.org/pdf/2610.22684",
-  },
-  {
-    title: "Forecast-Dojo: Replayable Environments for Benchmarking and Training LLM Forecasting Agents",
-    authors: "Liqin Ye, Haorui Wang, Fardin Ahmed, Rongzhi Zhang, Yuan He, Ziyuan Lin, Yanbin Yin, Jing Peng, Michael Galarnyk, Sudheer Chava and Chao Zhang.",
-    venue: "Preprint on ArXiv",
-    year: "2026",
-    first: true,
-    url: "https://arxiv.org/pdf/2609.28876",
-  },
-  {
     title: "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
     authors: "RSI-Exam Team",
     venue: "Preprint on ArXiv",
@@ -160,6 +144,22 @@ const PREPRINTS = [
 ];
 
 const PUBLICATIONS = [
+  {
+    title: "AlphaBet: Reinforcement Learning for LLM Event Forecasting Agents",
+    authors: "Liqin Ye, Rongzhi Zhang, Xin Liu, Zheng Li, Yuan He, Qingyu Yin, Priyanka Nigam and Chao Zhang.",
+    venue: "ICLR",
+    year: "2027",
+    first: false,
+    url: "https://arxiv.org/pdf/2610.22684",
+  },
+  {
+    title: "Forecast-Dojo: Replayable Environments for Benchmarking and Training LLM Forecasting Agents",
+    authors: "Liqin Ye, Haorui Wang, Fardin Ahmed, Rongzhi Zhang, Yuan He, Ziyuan Lin, Yanbin Yin, Jing Peng, Michael Galarnyk, Sudheer Chava and Chao Zhang.",
+    venue: "ICLR",
+    year: "2027",
+    first: false,
+    url: "https://arxiv.org/pdf/2609.28876",
+  },
   {
     title: "QUBRIC: Co-Designing Queries and Rubrics for RL Beyond Verifiable Rewards",
     authors: "Rongzhi Zhang*, Rui Feng*, Zhihan Zhang*, Jingfeng Yang, Qingyu Yin, Xin Liu, Zixuan Zhang, Priyanka Nigam, Bing Yin, Tuo Zhao and Chao Zhang.",
